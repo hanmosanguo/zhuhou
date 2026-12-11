@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<!--#head:index-->
+</head>
+<body>
+<!--#header:index-->
+<main id="main">
+
+<section class="hero" aria-labelledby="title">
+  <div class="hero-bg"><picture><source media="(max-width: 600px)" srcset="assets/img/hero_m.webp"><img src="assets/img/key_art.webp" srcset="assets/img/key_art_s.webp 960w, assets/img/key_art.webp 1536w" sizes="100vw" alt="" fetchpriority="high"></picture></div>
+  <div class="embers" aria-hidden="true"></div>
+  <div class="wrap">
+    <img class="hero-icon" src="assets/img/app_icon.webp" width="112" height="112" alt="">
+    <div class="kicker" data-i18n="hero.kicker"></div>
+    <h1 class="title" id="title"><span class="t1" data-i18n="game.name"></span><span class="t2" data-i18n="game.chapter"></span></h1>
+    <p class="tagline" data-i18n="hero.tagline"></p>
+    <div class="hero-cta">
+      <a class="btn btn-red" href="https://discord.gg/j6zhhXjq9u" data-discord rel="noopener" target="_blank">{{icon:discord}}<span data-i18n="btn.discord"></span></a>
+      <a class="btn btn-ghost" href="#platforms" data-i18n="btn.platforms"></a>
+    </div>
+    <div class="hero-meta" data-i18n="hero.meta"></div>
+  </div>
+</section>
+
+<div class="quote wrap"><p data-i18n="quote.text"></p><cite data-i18n="quote.src"></cite></div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow" data-i18n="feat.eyebrow"></div><h2 data-i18n="feat.title"></h2></div>
+    <div class="feats">
+      <div class="feat"><span class="no">壹</span><h3 data-i18n="feat.1.t"></h3><p data-i18n="feat.1.d"></p></div>
+      <div class="feat"><span class="no">貳</span><h3 data-i18n="feat.2.t"></h3><p data-i18n="feat.2.d"></p></div>
+      <div class="feat"><span class="no">參</span><h3 data-i18n="feat.3.t"></h3><p data-i18n="feat.3.d"></p></div>
+      <div class="feat"><span class="no">肆</span><h3 data-i18n="feat.4.t"></h3><p data-i18n="feat.4.d"></p></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="allies">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow" data-i18n="allies.eyebrow"></div><h2 data-i18n="allies.title"></h2><p class="lead" data-i18n="allies.lead"></p></div>
+    <!--#pets-->
+    <div class="ally-mech">
+      <div class="mech"><span class="mk">旨</span><div><h3 data-i18n="allies.edict.t"></h3><p data-i18n="allies.edict.d"></p></div></div>
+      <div class="mech"><span class="mk">烽</span><div><h3 data-i18n="allies.beacon.t"></h3><p data-i18n="allies.beacon.d"></p></div></div>
+      <div class="mech"><span class="mk">盟</span><div><h3 data-i18n="allies.flag.t"></h3><p data-i18n="allies.flag.d"></p></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="heroes">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow" data-i18n="heroes.eyebrow"></div><h2 data-i18n="heroes.title"></h2></div>
+    <div class="heroes">
+      <article class="hcard sj">
+        <div class="hcard-top">
+          <div class="hstage">{{sprite:sun_jian:1}}</div>
+          <div><h3 class="hname" data-i18n="sj.name"></h3><div class="hep" data-i18n="sj.epithet"></div></div>
+        </div>
+        <p class="hdesc" data-i18n="sj.desc"></p>
+        <p class="sk-title" data-i18n="heroes.skills"></p>
+        <!--#skills:sun_jian-->
+      </article>
+      <div class="hcol">
+        <article class="hcard zf">
+          <div class="hcard-top">
+            <div class="hstage">{{sprite:zhang_fei:1}}</div>
+            <div><h3 class="hname" data-i18n="zf.name"></h3><div class="hep" data-i18n="zf.epithet"></div><span class="wip" data-i18n="zf.note"></span></div>
+          </div>
+          <p class="hdesc" data-i18n="zf.desc"></p>
+        </article>
+        <article class="hcard pack">
+          <div class="hcard-top">
+            <div class="hstage duo">{{sprite:guan_yu:1}}{{sprite:zhao_yun:1}}</div>
+            <div><h3 class="hname small" data-i18n="pack.name"></h3><div class="hep" data-i18n="pack.epithet"></div></div>
+          </div>
+          <p class="hdesc" data-i18n="pack.desc"></p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="units">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow" data-i18n="units.eyebrow"></div><h2 data-i18n="units.title"></h2><p class="lead" data-i18n="units.lead"></p></div>
+    <h3 class="sub-head" data-i18n="units.mobs"></h3>
+    <!--#mobs-->
+    <h3 class="sub-head" style="margin-top:56px" data-i18n="units.bosses"></h3>
+    <!--#bosses-->
+    <p class="note" data-i18n="units.bossrule"></p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="camps">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow" data-i18n="camps.eyebrow"></div><h2 data-i18n="camps.title"></h2></div>
+    <div class="camps">
+      <div class="camp"><img src="assets/icons/camp_infantry.webp" width="72" height="72" alt="" loading="lazy"><div><h3 data-i18n="camp.inf"></h3><p data-i18n="camp.inf.d"></p></div></div>
+      <div class="camp"><img src="assets/icons/camp_cavalry.webp" width="72" height="72" alt="" loading="lazy"><div><h3 data-i18n="camp.cav"></h3><p data-i18n="camp.cav.d"></p></div></div>
+      <div class="camp"><img src="assets/icons/camp_archer.webp" width="72" height="72" alt="" loading="lazy"><div><h3 data-i18n="camp.arc"></h3><p data-i18n="camp.arc.d"></p></div></div>
+    </div>
+    <p class="note" data-i18n="camps.dove"></p>
+    <h3 class="sub-head" style="margin-top:48px" data-i18n="jimou.title"></h3>
+    <p class="jm-lead" data-i18n="jimou.lead"></p>
+    <!--#jimou-->
+    <p class="note" data-i18n="jimou.more"></p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow" data-i18n="gallery.eyebrow"></div><h2 data-i18n="gallery.title"></h2></div>
+    <div class="gallery">
+      {{shot:battle:big}}
+      {{shot:edict:}}
+      {{shot:hulao:}}
+      {{shot:dongzhuo:third}}
+      {{shot:cards:third}}
+      {{shot:temple:third}}
+    </div>
+    <p class="shot-note" data-i18n="gallery.note"></p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="community">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow" data-i18n="comm.eyebrow"></div><h2 data-i18n="comm.title"></h2></div>
+    <div class="community">
+      <div class="discord">
+        <h3>Discord</h3>
+        <p data-i18n="comm.desc"></p>
+        <a class="btn" href="https://discord.gg/j6zhhXjq9u" data-discord rel="noopener" target="_blank">{{icon:discord}}<span data-i18n="btn.discord"></span></a>
+        <span class="link">discord.gg/j6zhhXjq9u</span>
+      </div>
+      <div class="fb">
+        <h3 data-i18n="comm.fb.t"></h3>
+        <p data-i18n="comm.fb.d"></p>
+        <a class="btn btn-ghost" href="mailto:hanmosanguo@gmail.com" data-email><span data-i18n="btn.email"></span></a>
+        <a class="mail" href="mailto:hanmosanguo@gmail.com" data-email>hanmosanguo@gmail.com</a>
+      </div>
+    </div>
+    <div class="socials">
+      <h3 data-i18n="comm.follow"></h3>
+      <ul>{{socials}}</ul>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="platforms">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow" data-i18n="plat.eyebrow"></div><h2 data-i18n="plat.title"></h2></div>
+    <p class="price" data-i18n="plat.price"></p>
+    <div class="platforms">
+      <div class="plat" data-store="ios"><span class="pn">App Store</span><span class="pd" data-i18n="plat.ios"></span><span class="pp" data-i18n="plat.ios.p"></span><span class="ps" data-i18n="plat.soon"></span></div>
+      <div class="plat" data-store="mac"><span class="pn">Mac App Store</span><span class="pd" data-i18n="plat.mac"></span><span class="pp" data-i18n="plat.mac.p"></span><span class="ps" data-i18n="plat.soon"></span></div>
+    </div>
+    <p class="pack-note" data-i18n="plat.pack"></p>
+    <p class="pack-note" data-i18n="plat.cross"></p>
+    <p class="local-note" data-i18n="plat.local"></p>
+    <ul class="pfeats">
+      <li data-i18n="plat.f1"></li><li data-i18n="plat.f2"></li><li data-i18n="plat.f3"></li><li data-i18n="plat.f4"></li><li data-i18n="plat.f5"></li><li data-i18n="plat.f6"></li>
+    </ul>
+    <p style="text-align:center;margin-top:30px"><a class="btn btn-ghost" href="manual.html" data-i18n="btn.manual"></a></p>
+  </div>
+</section>
+
+</main>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true"><button type="button" data-close data-i18n-attr="aria-label:btn.close">×</button><img alt=""><p></p></div>
+<!--#footer-->
+</body>
+</html>

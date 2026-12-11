@@ -1,0 +1,933 @@
+{
+ "_說明": "EP2《諸侯勤王》官網字串。每個 key 四種語言；zh-Hans 留空會由 tools/build_pages.py 用 zhconv 自動轉。事實來源：ep2/遊戲說明書_EP2_諸侯勤王.md、docs/EP2_諸侯勤王_設計草稿.md；售價＝使用者 12/11 定案。",
+ "meta.title": {
+  "zh-Hant": "漢末萬人敵－諸侯勤王｜官方網站",
+  "en": "Ten Thousand Foes: Lords of the Han — Official Site",
+  "ja": "漢末万人敵 ―諸侯勤王―｜公式サイト",
+  "zh-Hans": "汉末万人敌－诸侯勤王｜官方网站"
+ },
+ "meta.desc": {
+  "zh-Hant": "董卓亂政，十八路諸侯各懷鬼胎。率孫堅、張飛，牽著諸侯派來的阿貓阿狗，點烽火、奉聖旨，從會盟大營一路殺到董卓魔宴。三國像素動作生存續作，iPhone・iPad・Mac 2027 年推出。",
+  "en": "Dong Zhuo holds the throne hostage and the rebel lords won't lift a finger. Lead Sun Jian or Zhang Fei, herd the lords' cats and dogs, light the beacons and seize imperial edicts all the way to Dong Zhuo's demon feast. A pixel-art Three Kingdoms action survival sequel, coming to iPhone, iPad and Mac in 2027.",
+  "ja": "董卓が朝廷を牛耳り、十八路の諸侯はそれぞれ思惑を抱えて動かない。孫堅・張飛を率い、諸侯が寄こした犬猫を引き連れ、烽火を上げ聖旨を奉じて、董卓の魔宴まで斬り進め。ドット絵三国志アクションサバイバルの続編、2027年 iPhone・iPad・Mac で登場。",
+  "zh-Hans": "董卓乱政，十八路诸侯各怀鬼胎。率孙坚、张飞，牵着诸侯派来的阿猫阿狗，点烽火、奉圣旨，从会盟大营一路杀到董卓魔宴。三国像素动作生存续作，iPhone・iPad・Mac 2027 年推出。"
+ },
+ "game.name": {
+  "zh-Hant": "漢末萬人敵",
+  "en": "Ten Thousand Foes",
+  "ja": "漢末万人敵",
+  "zh-Hans": "汉末万人敌"
+ },
+ "game.chapter": {
+  "zh-Hant": "諸侯勤王",
+  "en": "Lords of the Han",
+  "ja": "諸侯勤王",
+  "zh-Hans": "诸侯勤王"
+ },
+ "nav.features": {
+  "zh-Hant": "遊戲特色",
+  "en": "Features",
+  "ja": "特徴",
+  "zh-Hans": "游戏特色"
+ },
+ "nav.allies": {
+  "zh-Hant": "勤王盟軍",
+  "en": "Allies",
+  "ja": "勤王の盟軍",
+  "zh-Hans": "勤王盟军"
+ },
+ "nav.heroes": {
+  "zh-Hant": "英雄",
+  "en": "Heroes",
+  "ja": "英雄",
+  "zh-Hans": "英雄"
+ },
+ "nav.units": {
+  "zh-Hant": "西涼群寇",
+  "en": "Enemies",
+  "ja": "西涼の賊",
+  "zh-Hans": "西凉群寇"
+ },
+ "nav.camps": {
+  "zh-Hant": "營寨與計謀",
+  "en": "Camps & Stratagems",
+  "ja": "陣と計略",
+  "zh-Hans": "营寨与计谋"
+ },
+ "nav.gallery": {
+  "zh-Hant": "遊戲畫面",
+  "en": "Gallery",
+  "ja": "ギャラリー",
+  "zh-Hans": "游戏画面"
+ },
+ "nav.community": {
+  "zh-Hant": "社群",
+  "en": "Community",
+  "ja": "コミュニティ",
+  "zh-Hans": "社群"
+ },
+ "nav.manual": {
+  "zh-Hant": "說明書",
+  "en": "Manual",
+  "ja": "説明書",
+  "zh-Hans": "说明书"
+ },
+ "nav.support": {
+  "zh-Hant": "支援",
+  "en": "Support",
+  "ja": "サポート",
+  "zh-Hans": "支援"
+ },
+ "nav.home": {
+  "zh-Hant": "首頁",
+  "en": "Home",
+  "ja": "ホーム",
+  "zh-Hans": "首页"
+ },
+ "nav.menu": {
+  "zh-Hant": "選單",
+  "en": "Menu",
+  "ja": "メニュー",
+  "zh-Hans": "选单"
+ },
+ "nav.lang": {
+  "zh-Hant": "語言",
+  "en": "Language",
+  "ja": "言語",
+  "zh-Hans": "语言"
+ },
+ "hero.kicker": {
+  "zh-Hant": "三國像素・動作生存　第二篇",
+  "en": "Pixel-art Three Kingdoms action survival · Part II",
+  "ja": "ドット絵三国志・アクションサバイバル　第二篇",
+  "zh-Hans": "三国像素・动作生存　第二篇"
+ },
+ "hero.tagline": {
+  "zh-Hant": "黃巾雖平，董卓亂政！十八路諸侯會盟討賊，卻個個按兵不動。率江東猛虎孫堅、燕人張飛，牽著諸侯派來的阿貓阿狗，點烽火、奉聖旨，闖過汜水關、虎牢關，直搗董卓魔宴。",
+  "en": "The Yellow Turbans are crushed, but Dong Zhuo now rules the court. Eighteen lords swear to stop him — then sit on their hands. Lead Sun Jian, the Tiger of Jiangdong, or Zhang Fei of Yan, herd the cats and dogs the lords send along, light the beacons, seize imperial edicts, storm Sishui and Hulao Pass, and crash Dong Zhuo's demon feast.",
+  "ja": "黄巾は平らげたが、今度は董卓が朝廷を乱す！十八路の諸侯は盟を結んだものの、誰ひとり動こうとしない。江東の猛虎・孫堅、燕人・張飛を率い、諸侯が寄こした犬猫を引き連れ、烽火を上げ聖旨を奉じ、汜水関・虎牢関を越えて董卓の魔宴へ斬り込め。",
+  "zh-Hans": "黄巾虽平，董卓乱政！十八路诸侯会盟讨贼，却个个按兵不动。率江东猛虎孙坚、燕人张飞，牵着诸侯派来的阿猫阿狗，点烽火、奉圣旨，闯过汜水关、虎牢关，直捣董卓魔宴。"
+ },
+ "hero.meta": {
+  "zh-Hant": "iPhone・iPad・Mac　2027 年推出・免費下載",
+  "en": "iPhone · iPad · Mac · Coming 2027 · Free to download",
+  "ja": "iPhone・iPad・Mac　2027年配信予定・基本無料",
+  "zh-Hans": "iPhone・iPad・Mac　2027 年推出・免费下载"
+ },
+ "btn.discord": {
+  "zh-Hant": "加入 Discord",
+  "en": "Join our Discord",
+  "ja": "Discord に参加",
+  "zh-Hans": "加入 Discord"
+ },
+ "btn.platforms": {
+  "zh-Hant": "平台與售價",
+  "en": "Platforms & Pricing",
+  "ja": "対応機種と価格",
+  "zh-Hans": "平台与售价"
+ },
+ "btn.manual": {
+  "zh-Hant": "閱讀完整說明書",
+  "en": "Read the full manual",
+  "ja": "説明書をすべて読む",
+  "zh-Hans": "阅读完整说明书"
+ },
+ "btn.email": {
+  "zh-Hant": "寄信給我們",
+  "en": "Email us",
+  "ja": "メールを送る",
+  "zh-Hans": "寄信给我们"
+ },
+ "btn.close": {
+  "zh-Hant": "關閉",
+  "en": "Close",
+  "ja": "閉じる",
+  "zh-Hans": "关闭"
+ },
+ "quote.text": {
+  "zh-Hant": "勤王之師十八路，真英雄者幾人？",
+  "en": "Eighteen armies marched to save the throne. How many of them were heroes?",
+  "ja": "勤王の師は十八路、真の英雄は幾人ぞ。",
+  "zh-Hans": "勤王之师十八路，真英雄者几人？"
+ },
+ "quote.src": {
+  "zh-Hant": "——《討董勤王錄》",
+  "en": "— Annals of the Campaign Against Dong Zhuo",
+  "ja": "――『討董勤王録』",
+  "zh-Hans": "——《讨董勤王录》"
+ },
+ "feat.eyebrow": {
+  "zh-Hant": "遊戲特色",
+  "en": "Features",
+  "ja": "特徴",
+  "zh-Hans": "游戏特色"
+ },
+ "feat.title": {
+  "zh-Hant": "諸侯不動，英雄自己上",
+  "en": "The Lords Won't Fight. You Will.",
+  "ja": "諸侯が動かぬなら、英雄が行く",
+  "zh-Hans": "诸侯不动，英雄自己上"
+ },
+ "feat.1.t": {
+  "zh-Hant": "一騎當千",
+  "en": "A Match for a Thousand",
+  "ja": "一騎当千",
+  "zh-Hans": "一骑当千"
+ },
+ "feat.1.d": {
+  "zh-Hant": "英雄自動揮刀、武技自動施放，你只管走位、紮營。手機左手搖桿右手紮營，Mac 鍵盤與 Xbox／PS 手把都能上陣。",
+  "en": "Your hero attacks and casts skills on his own — you choose where to move and where to make camp. Touch controls on iPhone, keyboard or Xbox/PS controller on Mac.",
+  "ja": "英雄は自動で斬り、武技も自動で繰り出す。あなたは立ち回りと布陣に専念するだけ。iPhone はタッチ操作、Mac はキーボードや Xbox／PS コントローラーに対応。",
+  "zh-Hans": "英雄自动挥刀、武技自动施放，你只管走位、扎营。手机左手摇杆右手扎营，Mac 键盘与 Xbox／PS 手把都能上阵。"
+ },
+ "feat.2.t": {
+  "zh-Hant": "牽兵勤王",
+  "en": "Borrowed Troops",
+  "ja": "兵を借りて勤王",
+  "zh-Hans": "牵兵勤王"
+ },
+ "feat.2.d": {
+  "zh-Hant": "碰一下諸侯家旗，柴犬、狼犬、小貓就跟在身後替你擋刀；撿到天降聖旨，這群汪汪隊才肯奉旨出擊。",
+  "en": "Touch a lord's banner and his shiba inus, wolfdogs and kittens fall in behind you to soak up hits. Grab an imperial edict and the whole pack finally charges in.",
+  "ja": "諸侯の家旗に触れれば、柴犬・狼犬・子猫が背後に付いて刃を代わりに受ける。天から降る聖旨を拾えば、ついに犬猫隊が奉旨出撃！",
+  "zh-Hans": "碰一下诸侯家旗，柴犬、狼犬、小猫就跟在身后替你挡刀；捡到天降圣旨，这群汪汪队才肯奉旨出击。"
+ },
+ "feat.3.t": {
+  "zh-Hant": "烽火連天",
+  "en": "Light the Beacons",
+  "ja": "烽火連天",
+  "zh-Hans": "烽火连天"
+ },
+ "feat.3.d": {
+  "zh-Hant": "親手點燃烽火台，四方聯軍朝狼煙飛奔來援、補進營寨；狼煙還會提早預警西涼大將的必殺。",
+  "en": "Light a beacon tower and allied wolfdogs race in from every side to reinforce your camps — and the smoke gives early warning of a boss's deadliest moves.",
+  "ja": "烽火台に自ら火を入れれば、四方から盟軍が狼煙めがけて駆けつけ陣を補強。狼煙は西涼の大将の必殺技もいち早く知らせる。",
+  "zh-Hans": "亲手点燃烽火台，四方联军朝狼烟飞奔来援、补进营寨；狼烟还会提早预警西凉大将的必杀。"
+ },
+ "feat.4.t": {
+  "zh-Hant": "雄關血路",
+  "en": "Through the Passes",
+  "ja": "雄関の血路",
+  "zh-Hans": "雄关血路"
+ },
+ "feat.4.d": {
+  "zh-Hant": "從會盟大營一路向西：汜水關、虎牢關城牆夾道、箭樓放箭，殺過五位西涼大將，最後直搗董卓魔宴。",
+  "en": "March west from the coalition camp through the walled corridors of Sishui and Hulao Pass, archers firing from the towers, past five Xiliang generals to Dong Zhuo's demon feast.",
+  "ja": "会盟の陣から一路西へ。城壁に挟まれ櫓から矢の降る汜水関・虎牢関を抜け、西涼の大将五人を斬り、董卓の魔宴へ。",
+  "zh-Hans": "从会盟大营一路向西：汜水关、虎牢关城墙夹道、箭楼放箭，杀过五位西凉大将，最后直捣董卓魔宴。"
+ },
+ "allies.eyebrow": {
+  "zh-Hant": "勤王盟軍",
+  "en": "Your Allies",
+  "ja": "勤王の盟軍",
+  "zh-Hans": "勤王盟军"
+ },
+ "allies.title": {
+  "zh-Hant": "聖旨、烽火與阿貓阿狗",
+  "en": "Edicts, Beacons and a Pack of Pets",
+  "ja": "聖旨と烽火と犬猫たち",
+  "zh-Hans": "圣旨、烽火与阿猫阿狗"
+ },
+ "allies.lead": {
+  "zh-Hant": "十八路諸侯不肯親上火線，只派來一群「共襄盛舉」的追隨軍。平常只擋不打——每跟著一隊，主公受到的傷害少 2.5%，最多三成。",
+  "en": "The lords won't fight in person — they only send followers to 'show support'. They never attack on their own, but every squad trailing you cuts the damage you take by 2.5%, up to 30%.",
+  "ja": "諸侯は自ら矢面に立たず、「お付き合い」の随行軍を寄こすだけ。普段は手を出さないが、一隊ついてくるごとに主公の被ダメージが 2.5% 減り、最大三割まで軽くなる。",
+  "zh-Hans": "十八路诸侯不肯亲上火线，只派来一群“共襄盛举”的追随军。平常只挡不打——每跟着一队，主公受到的伤害少 2.5%，最多三成。"
+ },
+ "pet.dog": {
+  "zh-Hant": "柴犬",
+  "en": "Shiba Inu",
+  "ja": "柴犬",
+  "zh-Hans": "柴犬"
+ },
+ "pet.dog.from": {
+  "zh-Hant": "劉家・步兵",
+  "en": "House Liu · Infantry",
+  "ja": "劉家・歩兵",
+  "zh-Hans": "刘家・步兵"
+ },
+ "pet.dog.d": {
+  "zh-Hant": "奉旨出擊時撲向主公周圍的賊兵近身撲咬；紮營時走進步兵營。",
+  "en": "When an edict arrives, pounces on nearby enemies; when you make camp, marches into the Infantry Camp.",
+  "ja": "奉旨出撃では主公の周りの賊兵に飛びかかって噛みつく。布陣すれば歩兵営に入る。",
+  "zh-Hans": "奉旨出击时扑向主公周围的贼兵近身扑咬；扎营时走进步兵营。"
+ },
+ "pet.bigdog": {
+  "zh-Hant": "狼犬",
+  "en": "Wolfdog",
+  "ja": "狼犬",
+  "zh-Hans": "狼犬"
+ },
+ "pet.bigdog.from": {
+  "zh-Hant": "曹家・騎兵",
+  "en": "House Cao · Cavalry",
+  "ja": "曹家・騎兵",
+  "zh-Hans": "曹家・骑兵"
+ },
+ "pet.bigdog.d": {
+  "zh-Hant": "衝撞撕咬；點燃烽火台時，狼犬聯軍也會從畫面外飛奔來援。",
+  "en": "Rams and bites. Light a beacon and a wolfdog coalition races in from off-screen to help.",
+  "ja": "体当たりして噛みつく。烽火台に火を入れれば、狼犬の盟軍が画面の外から駆けつける。",
+  "zh-Hans": "冲撞撕咬；点燃烽火台时，狼犬联军也会从画面外飞奔来援。"
+ },
+ "pet.cat": {
+  "zh-Hant": "小貓",
+  "en": "Kitten",
+  "ja": "子猫",
+  "zh-Hans": "小猫"
+ },
+ "pet.cat.from": {
+  "zh-Hant": "孫家・袁家・弓兵",
+  "en": "Houses Sun & Yuan · Archers",
+  "ja": "孫家・袁家・弓兵",
+  "zh-Hans": "孙家・袁家・弓兵"
+ },
+ "pet.cat.d": {
+  "zh-Hant": "遠遠丟出毛線球；紮營時走進弓箭營。",
+  "en": "Lobs balls of yarn from a distance; joins the Archer Camp when you make camp.",
+  "ja": "遠くから毛糸玉を投げる。布陣すれば弓兵営に入る。",
+  "zh-Hans": "远远丢出毛线球；扎营时走进弓箭营。"
+ },
+ "allies.edict.t": {
+  "zh-Hant": "天降聖旨",
+  "en": "Imperial Edict",
+  "ja": "天降る聖旨",
+  "zh-Hans": "天降圣旨"
+ },
+ "allies.edict.d": {
+  "zh-Hant": "「聖旨到——」一支掛著黃絹的箭射進戰場。拾起高呼「勤王討賊！」，追隨軍全數出擊，營寨攻擊大增、冷卻大減。",
+  "en": "\"An edict arrives!\" An arrow bearing yellow silk thuds into the field. Pick it up, shout \"Serve the throne!\", and every follower attacks while your camps hit harder and recharge faster.",
+  "ja": "「聖旨到着――」黄絹を結んだ矢が戦場に突き立つ。拾って「勤王討賊！」と叫べば随行軍が総出撃し、陣の攻撃も大幅に上がる。",
+  "zh-Hans": "“圣旨到——”一支挂着黄绢的箭射进战场。拾起高呼“勤王讨贼！”，追随军全数出击，营寨攻击大增、冷却大减。"
+ },
+ "allies.beacon.t": {
+  "zh-Hant": "烽火台",
+  "en": "Beacon Towers",
+  "ja": "烽火台",
+  "zh-Hans": "烽火台"
+ },
+ "allies.beacon.d": {
+  "zh-Hant": "碰一下點燃狼煙四十息：聯軍來援、補進附近營寨，畫面邊緣浮現箭頭指出大將方位。烽火台會被打倒，倒了就不會自己重建。",
+  "en": "Touch one to light forty seconds of smoke: allies rush in and reinforce nearby camps, and arrows at the screen edge point to the boss. Towers can be knocked down — and won't rebuild on their own.",
+  "ja": "触れて狼煙を四十息上げる。盟軍が来援して近くの陣を補い、画面端の矢印が大将の位置を示す。烽火台は倒されると自力では再建されない。",
+  "zh-Hans": "碰一下点燃狼烟四十息：联军来援、补进附近营寨，画面边缘浮现箭头指出大将方位。烽火台会被打倒，倒了就不会自己重建。"
+ },
+ "allies.flag.t": {
+  "zh-Hant": "盟主令旗",
+  "en": "Alliance Banner",
+  "ja": "盟主の令旗",
+  "zh-Hans": "盟主令旗"
+ },
+ "allies.flag.d": {
+  "zh-Hant": "營寨一紮好，營後便升起金色「盟」字令旗；光環內的營寨攻速提升、飛鴿絕技冷卻縮短。",
+  "en": "Every camp you pitch raises a golden \"Alliance\" banner. Camps inside its aura attack faster and recharge their dove specials sooner.",
+  "ja": "陣を張れば背後に金色の「盟」の令旗が立つ。光の輪の内の陣は攻撃速度が上がり、伝書鳩の絶技の待ち時間も縮む。",
+  "zh-Hans": "营寨一扎好，营后便升起金色“盟”字令旗；光环内的营寨攻速提升、飞鸽绝技冷却缩短。"
+ },
+ "heroes.eyebrow": {
+  "zh-Hant": "英雄",
+  "en": "Heroes",
+  "ja": "英雄",
+  "zh-Hans": "英雄"
+ },
+ "heroes.title": {
+  "zh-Hant": "江東猛虎與勤王諸將",
+  "en": "The Tiger of Jiangdong and His Comrades",
+  "ja": "江東の猛虎と勤王の諸将",
+  "zh-Hans": "江东猛虎与勤王诸将"
+ },
+ "sj.name": {
+  "zh-Hant": "孫堅",
+  "en": "Sun Jian",
+  "ja": "孫堅",
+  "zh-Hans": "孙坚"
+ },
+ "sj.epithet": {
+  "zh-Hant": "江東猛虎・字文台",
+  "en": "The Tiger of Jiangdong",
+  "ja": "江東の猛虎・字は文台",
+  "zh-Hans": "江东猛虎・字文台"
+ },
+ "sj.desc": {
+  "zh-Hant": "十八路諸侯中自請為前部先鋒的長沙太守。手中古錠刀一劈便是扇形斬擊，刀口更飛出一道金紅月牙刀氣，穿透沿途賊兵。",
+  "en": "The Governor of Changsha who volunteered to lead the coalition's vanguard. Each swing of his Ancient Ingot Saber cuts a wide arc and sends a gold-red crescent of blade qi tearing through the ranks.",
+  "ja": "十八路の諸侯の中でただ一人、自ら先鋒を買って出た長沙太守。古錠刀の一振りは扇状に斬り払い、刃先から金紅の三日月の刀気が飛んで賊兵を貫く。",
+  "zh-Hans": "十八路诸侯中自请为前部先锋的长沙太守。手中古锭刀一劈便是扇形斩击，刀口更飞出一道金红月牙刀气，穿透沿途贼兵。"
+ },
+ "zf.name": {
+  "zh-Hant": "張飛",
+  "en": "Zhang Fei",
+  "ja": "張飛",
+  "zh-Hans": "张飞"
+ },
+ "zf.epithet": {
+  "zh-Hant": "燕人・字翼德",
+  "en": "Zhang Yide of Yan",
+  "ja": "燕人・字は翼徳",
+  "zh-Hans": "燕人・字翼德"
+ },
+ "zf.desc": {
+  "zh-Hant": "桃園結義的三弟，一桿丈八蛇矛「搓、搓、搓」三連刺，一下比一下重；練到五級，每一刺都竄出藍紫雷電，第三下更在盡頭炸開電火花。蓋世武技尚在鍛造中，眼下全憑蛇矛與三軍營寨殺敵。",
+  "en": "The youngest of the Peach Garden brothers. His Serpent Spear strikes in a three-thrust combo, each harder than the last; from level 5 every thrust crackles with violet lightning, and the third explodes in sparks. His signature skills are still being forged — for now it's the spear and your camps.",
+  "ja": "桃園の誓いの末弟。丈八蛇矛の三連突きは一撃ごとに重くなり、レベル五からは突くたびに青紫の雷が走り、三撃目は先端で火花が炸裂する。蓋世の武技はいまだ鍛錬中――今は蛇矛と三軍の陣で戦う。",
+  "zh-Hans": "桃园结义的三弟，一杆丈八蛇矛“搓、搓、搓”三连刺，一下比一下重；练到五级，每一刺都窜出蓝紫雷电，第三下更在尽头炸开电火花。盖世武技尚在锻造中，眼下全凭蛇矛与三军营寨杀敌。"
+ },
+ "zf.note": {
+  "zh-Hant": "專屬武技製作中",
+  "en": "Signature skills in development",
+  "ja": "専用武技は制作中",
+  "zh-Hans": "专属武技制作中"
+ },
+ "pack.name": {
+  "zh-Hant": "武將包：關羽・趙雲",
+  "en": "Hero Pack: Guan Yu & Zhao Yun",
+  "ja": "武将パック：関羽・趙雲",
+  "zh-Hans": "武将包：关羽・赵云"
+ },
+ "pack.epithet": {
+  "zh-Hant": "另購・NT$60",
+  "en": "Sold separately · NT$60",
+  "ja": "別売・NT$60",
+  "zh-Hans": "另购・NT$60"
+ },
+ "pack.desc": {
+  "zh-Hant": "《黃巾篇》的美髯公與常山趙子龍也來勤王！兩人帶著與《黃巾篇》相同的全套蓋世武技上陣；撿到本命神兵青龍偃月刀、龍膽亮銀槍，威力與持續時間皆為一倍半。",
+  "en": "Guan Yu and Zhao Yun of the Yellow Turban chapter join the campaign with their full sets of signature skills. Finding their own legendary weapons — the Green Dragon Crescent Blade and Dragon-Gall Silver Spear — boosts power and duration by 1.5×.",
+  "ja": "『黄巾の乱』の美髯公と常山の趙子龍も勤王に駆けつける！二人は『黄巾の乱』と同じ蓋世の武技一式を携える。本命の神兵・青龍偃月刀と龍胆亮銀槍を拾えば、威力と持続時間が 1.5 倍に。",
+  "zh-Hans": "《黄巾篇》的美髯公与常山赵子龙也来勤王！两人带着与《黄巾篇》相同的全套盖世武技上阵；捡到本命神兵青龙偃月刀、龙胆亮银枪，威力与持续时间皆为一倍半。"
+ },
+ "heroes.skills": {
+  "zh-Hant": "蓋世武技",
+  "en": "Signature Skills",
+  "ja": "蓋世の武技",
+  "zh-Hans": "盖世武技"
+ },
+ "heroes.innate": {
+  "zh-Hant": "天生",
+  "en": "Innate",
+  "ja": "天賦",
+  "zh-Hans": "天生"
+ },
+ "units.eyebrow": {
+  "zh-Hant": "西涼群寇",
+  "en": "The Enemy",
+  "ja": "西涼の賊",
+  "zh-Hans": "西凉群寇"
+ },
+ "units.title": {
+  "zh-Hant": "董卓麾下",
+  "en": "Dong Zhuo's Host",
+  "ja": "董卓の麾下",
+  "zh-Hans": "董卓麾下"
+ },
+ "units.lead": {
+  "zh-Hant": "每一波都有新的強敵加入。認清每種兵的來路與對策，才能活著走到洛陽。",
+  "en": "New threats join with every wave. Learn what each one does — and how to answer it — if you want to reach Luoyang alive.",
+  "ja": "波ごとに新たな強敵が加わる。それぞれの手口と対策を知ってこそ、生きて洛陽にたどり着ける。",
+  "zh-Hans": "每一波都有新的强敌加入。认清每种兵的来路与对策，才能活着走到洛阳。"
+ },
+ "units.mobs": {
+  "zh-Hant": "賊兵",
+  "en": "Soldiers",
+  "ja": "賊兵",
+  "zh-Hans": "贼兵"
+ },
+ "units.bosses": {
+  "zh-Hant": "西涼大將",
+  "en": "Xiliang Generals",
+  "ja": "西涼の大将",
+  "zh-Hans": "西凉大将"
+ },
+ "units.trait": {
+  "zh-Hant": "特性",
+  "en": "Traits",
+  "ja": "特性",
+  "zh-Hans": "特性"
+ },
+ "units.counter": {
+  "zh-Hant": "應對",
+  "en": "Counter",
+  "ja": "対策",
+  "zh-Hans": "应对"
+ },
+ "units.skills": {
+  "zh-Hant": "招式",
+  "en": "Moves",
+  "ja": "技",
+  "zh-Hans": "招式"
+ },
+ "units.order": {
+  "zh-Hant": "第{n}位大將",
+  "en": "General #{n}",
+  "ja": "第{n}の大将",
+  "zh-Hans": "第{n}位大将"
+ },
+ "units.final": {
+  "zh-Hant": "最終大將",
+  "en": "Final Boss",
+  "ja": "最後の大将",
+  "zh-Hans": "最终大将"
+ },
+ "units.hidden": {
+  "zh-Hant": "隱藏關卡",
+  "en": "Secret Stage",
+  "ja": "隠しステージ",
+  "zh-Hans": "隐藏关卡"
+ },
+ "units.fire": {
+  "zh-Hant": "火攻",
+  "en": "Fire",
+  "ja": "火攻め",
+  "zh-Hans": "火攻"
+ },
+ "units.superarmor": {
+  "zh-Hant": "重甲",
+  "en": "Heavy armor",
+  "ja": "重装",
+  "zh-Hans": "重甲"
+ },
+ "units.ranged": {
+  "zh-Hant": "遠程",
+  "en": "Ranged",
+  "ja": "遠距離",
+  "zh-Hans": "远程"
+ },
+ "units.elite": {
+  "zh-Hant": "精銳",
+  "en": "Elite",
+  "ja": "精鋭",
+  "zh-Hans": "精锐"
+ },
+ "units.bossrule": {
+  "zh-Hant": "西涼大將皆有「護體罡氣」：武技、營寨與寶物每秒能削的血量有限，唯有主公親手的普攻能一刀一刀破其根本。追隨軍與烽火聯軍也不敢碰大將。",
+  "en": "Every Xiliang general is shielded by a Warding Aura: skills, camps and treasures can only chip away so much per second. Only your own basic attacks break through — and your animal allies won't go near a general.",
+  "ja": "西涼の大将はみな「護体の罡気」をまとう。武技・陣・宝物で削れる体力は毎秒わずか。主公自らの通常攻撃だけが根本を破る。随行軍も烽火の盟軍も、大将には近寄らない。",
+  "zh-Hans": "西凉大将皆有“护体罡气”：武技、营寨与宝物每秒能削的血量有限，唯有主公亲手的普攻能一刀一刀破其根本。追随军与烽火联军也不敢碰大将。"
+ },
+ "units.hiddennote": {
+  "zh-Hant": "打倒董卓之後，還有人在等著你……",
+  "en": "Beat Dong Zhuo, and someone else will be waiting…",
+  "ja": "董卓を討ったその先で、待っている者がいる……",
+  "zh-Hans": "打倒董卓之后，还有人在等着你……"
+ },
+ "camps.eyebrow": {
+  "zh-Hant": "營寨與計謀",
+  "en": "Camps & Stratagems",
+  "ja": "陣と計略",
+  "zh-Hans": "营寨与计谋"
+ },
+ "camps.title": {
+  "zh-Hant": "安營紮寨，錦囊妙計",
+  "en": "Pitch Camp, Open the Brocade Pouch",
+  "ja": "陣を張り、錦嚢の計を開く",
+  "zh-Hans": "安营扎寨，锦囊妙计"
+ },
+ "camp.inf": {
+  "zh-Hant": "步兵營",
+  "en": "Infantry Camp",
+  "ja": "歩兵営",
+  "zh-Hans": "步兵营"
+ },
+ "camp.inf.d": {
+  "zh-Hant": "營門大開，精銳刀兵分批衝出迎擊；防禦最堅實的屏障。柴犬會自己走進來補兵。",
+  "en": "Gates swing open and elite swordsmen charge out in waves — your sturdiest bulwark. Shiba inus march in to reinforce it.",
+  "ja": "営門が開き、精鋭の刀兵が次々と迎え撃つ。最も堅い防壁。柴犬が自ら入って兵を補う。",
+  "zh-Hans": "营门大开，精锐刀兵分批冲出迎击；防御最坚实的屏障。柴犬会自己走进来补兵。"
+ },
+ "camp.cav": {
+  "zh-Hant": "騎兵營",
+  "en": "Cavalry Camp",
+  "ja": "騎兵営",
+  "zh-Hans": "骑兵营"
+ },
+ "camp.cav.d": {
+  "zh-Hant": "鐵騎直線衝殺，專破密集之敵；騎上名馬時更會朝你集結衝鋒。狼犬入此營。",
+  "en": "Iron cavalry charge in straight lines through dense crowds — and rally to you when you ride a famed steed. Wolfdogs join this camp.",
+  "ja": "鉄騎が一直線に突撃し、密集した敵を破る。名馬に乗れば主公のもとへ集結突撃。狼犬はこの陣に入る。",
+  "zh-Hans": "铁骑直线冲杀，专破密集之敌；骑上名马时更会朝你集结冲锋。狼犬入此营。"
+ },
+ "camp.arc": {
+  "zh-Hant": "弓箭營",
+  "en": "Archer Camp",
+  "ja": "弓兵営",
+  "zh-Hans": "弓箭营"
+ },
+ "camp.arc.d": {
+  "zh-Hant": "神射手不斷朝射程內的賊軍拋射追蹤箭雨。小貓入此營。",
+  "en": "Crack archers keep raining homing arrows on everything in range. Kittens join this camp.",
+  "ja": "神射手が射程内の賊へ追尾する矢の雨を降らせ続ける。子猫はこの陣に入る。",
+  "zh-Hans": "神射手不断朝射程内的贼军抛射追踪箭雨。小猫入此营。"
+ },
+ "camps.dove": {
+  "zh-Hant": "營寨絕技蓄滿時會放出飛鴿傳書——接到就發動大招；三營齊備時更會自動發動「三軍聯擊」。",
+  "en": "When a camp's special is ready it sends a messenger dove — catch it to unleash the attack. With all three camps on the field, they launch a Three-Army Strike on their own.",
+  "ja": "陣の絶技がたまると伝書鳩が飛んでくる。受け取れば大技発動。三陣がそろえば「三軍連撃」が自動で発動する。",
+  "zh-Hans": "营寨绝技蓄满时会放出飞鸽传书——接到就发动大招；三营齐备时更会自动发动“三军联击”。"
+ },
+ "jimou.title": {
+  "zh-Hant": "本篇新計",
+  "en": "New Stratagems",
+  "ja": "本篇の新しい計略",
+  "zh-Hans": "本篇新计"
+ },
+ "jimou.lead": {
+  "zh-Hant": "錦囊從賊兵身上掉落，拾得後依序施展；多數計謀隨主公智力延長、擴大。",
+  "en": "Brocade pouches drop from enemies and play out one at a time. Most grow longer and wider with your Intelligence.",
+  "ja": "錦嚢は賊兵が落とし、拾えば順に発動する。多くの計略は主公の知力で長く広くなる。",
+  "zh-Hans": "锦囊从贼兵身上掉落，拾得后依序施展；多数计谋随主公智力延长、扩大。"
+ },
+ "jm.fenghuo": {
+  "zh-Hant": "烽火連天",
+  "en": "Beacons Ablaze",
+  "ja": "烽火連天",
+  "zh-Hans": "烽火连天"
+ },
+ "jm.fenghuo.d": {
+  "zh-Hant": "全圖倒塌的烽火台一齊重新矗立；限時內所有營寨攻擊 +50%、冷卻減半。",
+  "en": "Every fallen beacon on the map rises again, and for a while all camps deal +50% damage and recharge twice as fast.",
+  "ja": "倒れた烽火台がすべて再び立ち上がる。しばらく全陣の攻撃 +50%、待ち時間半減。",
+  "zh-Hans": "全图倒塌的烽火台一齐重新矗立；限时内所有营寨攻击 +50%、冷却减半。"
+ },
+ "jm.mantian": {
+  "zh-Hant": "瞞天過海",
+  "en": "Cross the Sea Under Heaven's Eye",
+  "ja": "瞞天過海",
+  "zh-Hans": "瞒天过海"
+ },
+ "jm.mantian.d": {
+  "zh-Hant": "身形隱去，任何攻擊都打不到你；代價是不能普攻、武技暫停。危急脫身最好用。",
+  "en": "You turn translucent and nothing can hit you — but you can't attack and your skills pause. Perfect for escaping a death trap.",
+  "ja": "姿を消し、いかなる攻撃も当たらない。代わりに通常攻撃不可・武技は停止。窮地からの脱出に。",
+  "zh-Hans": "身形隐去，任何攻击都打不到你；代价是不能普攻、武技暂停。危急脱身最好用。"
+ },
+ "jm.chenhuo": {
+  "zh-Hant": "趁火打劫",
+  "en": "Loot a Burning House",
+  "ja": "趁火打劫",
+  "zh-Hans": "趁火打劫"
+ },
+ "jm.chenhuo.d": {
+  "zh-Hant": "周身一圈烈火：圈內賊兵立刻損失目前血量一半，大將損失一成。",
+  "en": "A ring of fire follows you: enemies inside instantly lose half their current HP; generals lose a tenth.",
+  "ja": "身の回りに炎の輪。輪の中の賊兵は現在の体力の半分を、大将は一割を即座に失う。",
+  "zh-Hans": "周身一圈烈火：圈内贼兵立刻损失目前血量一半，大将损失一成。"
+ },
+ "jm.beishui": {
+  "zh-Hant": "背水一戰",
+  "en": "Back to the River",
+  "ja": "背水の陣",
+  "zh-Hans": "背水一战"
+ },
+ "jm.beishui.d": {
+  "zh-Hant": "破釜沉舟！全體營寨出手速度 +50%、攻擊 +15%。",
+  "en": "Burn the boats! All camps attack 50% faster and hit 15% harder.",
+  "ja": "釜を破り舟を沈めよ！全陣の攻撃速度 +50%、攻撃 +15%。",
+  "zh-Hans": "破釜沉舟！全体营寨出手速度 +50%、攻击 +15%。"
+ },
+ "jm.bazhen": {
+  "zh-Hant": "八陣圖",
+  "en": "Stone Sentinel Maze",
+  "ja": "八陣図",
+  "zh-Hans": "八阵图"
+ },
+ "jm.bazhen.d": {
+  "zh-Hant": "巨石從天而降排成亂石陣，陣中賊兵被困十五秒、迷路亂走，你可自由進出痛擊。",
+  "en": "Boulders crash down into a maze around you. Enemies inside are trapped for 15 seconds, wandering lost while you come and go as you please.",
+  "ja": "巨石が降り注ぎ石の迷陣を成す。陣中の賊兵は十五秒閉じ込められて迷い歩き、主公は自由に出入りして叩ける。",
+  "zh-Hans": "巨石从天而降排成乱石阵，阵中贼兵被困十五秒、迷路乱走，你可自由进出痛击。"
+ },
+ "jimou.more": {
+  "zh-Hant": "另有橫掃千軍、金鐘罩、鐵索連環等《黃巾篇》名計，以及神兵、名馬、兵書，詳見說明書。",
+  "en": "Plus classic stratagems from the Yellow Turban chapter, divine weapons, famed steeds and war manuals — see the manual.",
+  "ja": "ほかに横掃千軍・金鐘罩・鉄鎖連環など『黄巾の乱』の名計、神兵・名馬・兵書も。詳しくは説明書へ。",
+  "zh-Hans": "另有横扫千军、金钟罩、铁索连环等《黄巾篇》名计，以及神兵、名马、兵书，详见说明书。"
+ },
+ "gallery.eyebrow": {
+  "zh-Hant": "遊戲畫面",
+  "en": "Gallery",
+  "ja": "ギャラリー",
+  "zh-Hans": "游戏画面"
+ },
+ "gallery.title": {
+  "zh-Hant": "烽火連天的三國沙場",
+  "en": "A Battlefield Ablaze",
+  "ja": "烽火連天の三国の戦場",
+  "zh-Hans": "烽火连天的三国沙场"
+ },
+ "gallery.note": {
+  "zh-Hant": "畫面為開發中版本。",
+  "en": "Screenshots from a build in development.",
+  "ja": "画面は開発中のものです。",
+  "zh-Hans": "画面为开发中版本。"
+ },
+ "shot.battle": {
+  "zh-Hant": "孫堅虎嘯龍吟、營寨齊發，與第一位大將李傕正面交鋒",
+  "en": "Sun Jian's Tiger's Roar and his camps take on Li Jue, the first general",
+  "ja": "孫堅の虎嘯龍吟と陣が一斉に、最初の大将・李傕と激突",
+  "zh-Hans": "孙坚虎啸龙吟、营寨齐发，与第一位大将李傕正面交锋"
+ },
+ "shot.edict": {
+  "zh-Hant": "聖旨插地、阿貓阿狗跟隊，四家諸侯營帳就在身旁",
+  "en": "An edict lands while the pets tag along, the four lords' tents close by",
+  "ja": "聖旨が突き立ち、犬猫が付き従う。四家の諸侯の陣幕もすぐそば",
+  "zh-Hans": "圣旨插地、阿猫阿狗跟队，四家诸侯营帐就在身旁"
+ },
+ "shot.hulao": {
+  "zh-Hant": "虎牢關：上下城牆夾峙的狹長關道",
+  "en": "Hulao Pass: a narrow corridor between towering walls",
+  "ja": "虎牢関：上下の城壁に挟まれた細長い関道",
+  "zh-Hans": "虎牢关：上下城墙夹峙的狭长关道"
+ },
+ "shot.dongzhuo": {
+  "zh-Hant": "最終大將：墮為妖鬼的國賊董卓",
+  "en": "The final boss: Dong Zhuo, tyrant turned demon",
+  "ja": "最後の大将：妖鬼に堕ちた国賊・董卓",
+  "zh-Hans": "最终大将：堕为妖鬼的国贼董卓"
+ },
+ "shot.cards": {
+  "zh-Hant": "升級抽卡：受命於天",
+  "en": "Level-up draft: Mandate of Heaven",
+  "ja": "レベルアップの抽選：受命於天",
+  "zh-Hans": "升级抽卡：受命于天"
+ },
+ "shot.temple": {
+  "zh-Hant": "古寺擲筊：聖杯！",
+  "en": "Casting moon blocks at the temple: a blessing!",
+  "ja": "古寺でポエを投げる：聖杯！",
+  "zh-Hans": "古寺掷筊：圣杯！"
+ },
+ "comm.eyebrow": {
+  "zh-Hant": "社群",
+  "en": "Community",
+  "ja": "コミュニティ",
+  "zh-Hans": "社群"
+ },
+ "comm.title": {
+  "zh-Hant": "與各路主公同陣",
+  "en": "Join Your Fellow Lords",
+  "ja": "諸国の主公とともに",
+  "zh-Hans": "与各路主公同阵"
+ },
+ "comm.desc": {
+  "zh-Hant": "在 Discord 交流戰術與配裝、分享英雄榜戰績、回報問題，並第一時間得知上市消息。",
+  "en": "Trade tactics and builds, share your leaderboard runs, report bugs and be the first to hear about the launch — on Discord.",
+  "ja": "Discord で戦術や構成を語り合い、英雄榜の戦績を共有し、不具合を報告し、配信情報をいち早く受け取ろう。",
+  "zh-Hans": "在 Discord 交流战术与配装、分享英雄榜战绩、回报问题，并第一时间得知上市消息。"
+ },
+ "comm.fb.t": {
+  "zh-Hant": "意見回饋",
+  "en": "Feedback",
+  "ja": "ご意見・ご感想",
+  "zh-Hans": "意见回馈"
+ },
+ "comm.fb.d": {
+  "zh-Hant": "有建議、發現 bug，或只是想說聲加油？歡迎來信。",
+  "en": "Suggestions, bug reports or just a word of encouragement? We'd love to hear from you.",
+  "ja": "ご提案、不具合の報告、応援のひとことも大歓迎です。",
+  "zh-Hans": "有建议、发现 bug，或只是想说声加油？欢迎来信。"
+ },
+ "comm.follow": {
+  "zh-Hant": "追蹤官方帳號",
+  "en": "Follow Us",
+  "ja": "公式アカウント",
+  "zh-Hans": "追踪官方账号"
+ },
+ "plat.eyebrow": {
+  "zh-Hant": "平台與售價",
+  "en": "Platforms & Pricing",
+  "ja": "対応機種と価格",
+  "zh-Hans": "平台与售价"
+ },
+ "plat.title": {
+  "zh-Hant": "2027 年推出",
+  "en": "Coming in 2027",
+  "ja": "2027年配信予定",
+  "zh-Hans": "2027 年推出"
+ },
+ "plat.price": {
+  "zh-Hant": "免費下載・第一位大將前免費暢玩",
+  "en": "Free to download · play free up to the first general",
+  "ja": "基本無料・最初の大将まで無料でプレイ",
+  "zh-Hans": "免费下载・第一位大将前免费畅玩"
+ },
+ "plat.soon": {
+  "zh-Hant": "即將推出",
+  "en": "Coming soon",
+  "ja": "近日配信",
+  "zh-Hans": "即将推出"
+ },
+ "plat.get": {
+  "zh-Hant": "前往商店",
+  "en": "View in store",
+  "ja": "ストアへ",
+  "zh-Hans": "前往商店"
+ },
+ "plat.ios": {
+  "zh-Hant": "iPhone・iPad",
+  "en": "iPhone · iPad",
+  "ja": "iPhone・iPad",
+  "zh-Hans": "iPhone・iPad"
+ },
+ "plat.ios.p": {
+  "zh-Hant": "買斷 NT$90：永久免廣告＋開放全部難度",
+  "en": "Unlock NT$90: no ads, ever, plus all difficulties",
+  "ja": "買い切り NT$90：広告なし＋全難易度を解放",
+  "zh-Hans": "买断 NT$90：永久免广告＋开放全部难度"
+ },
+ "plat.mac": {
+  "zh-Hant": "Mac（與 iPhone 同一個 App）",
+  "en": "Mac (same app as iPhone)",
+  "ja": "Mac（iPhone と同じアプリ）",
+  "zh-Hans": "Mac（与 iPhone 同一个 App）"
+ },
+ "plat.mac.p": {
+  "zh-Hant": "完整版 NT$180 解鎖・沒有廣告",
+  "en": "Full version unlock NT$180 · no ads",
+  "ja": "完全版 NT$180 で解放・広告なし",
+  "zh-Hans": "完整版 NT$180 解锁・没有广告"
+ },
+ "plat.pack": {
+  "zh-Hant": "武將包（關羽・趙雲）NT$60 另購，iPhone 與 Mac 皆同。",
+  "en": "Hero Pack (Guan Yu & Zhao Yun) sold separately for NT$60 on both iPhone and Mac.",
+  "ja": "武将パック（関羽・趙雲）は NT$60 で別売。iPhone・Mac 共通。",
+  "zh-Hans": "武将包（关羽・赵云）NT$60 另购，iPhone 与 Mac 皆同。"
+ },
+ "plat.cross": {
+  "zh-Hant": "iPhone／iPad 的買斷與 Mac 完整版分開購買；在 Mac 購買完整版者，iPhone／iPad 亦同享買斷。",
+  "en": "The iPhone / iPad unlock and the Mac full version are purchased separately; if you buy the full version on Mac, you also get the iPhone / iPad unlock.",
+  "ja": "iPhone／iPad の買い切りと Mac 完全版は別々の購入です。Mac で完全版を購入した方は、iPhone／iPad の買い切りも利用できます。",
+  "zh-Hans": "iPhone／iPad 的买断与 Mac 完整版分开购买；在 Mac 购买完整版者，iPhone／iPad 亦同享买断。"
+ },
+ "plat.local": {
+  "zh-Hant": "價格以台灣 App Store 為準，其他地區依 App Store 當地價格。",
+  "en": "Prices shown are for the Taiwan App Store; other regions use the local App Store equivalent.",
+  "ja": "価格は台湾 App Store のもの。その他の地域は各地の App Store の相当価格になります。",
+  "zh-Hans": "价格以台湾 App Store 为准，其他地区依 App Store 当地价格。"
+ },
+ "plat.f1": {
+  "zh-Hant": "單人遊戲",
+  "en": "Single-player",
+  "ja": "シングルプレイ",
+  "zh-Hans": "单人游戏"
+ },
+ "plat.f2": {
+  "zh-Hant": "遊戲語言：繁體中文",
+  "en": "Game language: Traditional Chinese",
+  "ja": "ゲームの言語：繁体字中国語",
+  "zh-Hans": "游戏语言：繁体中文"
+ },
+ "plat.f3": {
+  "zh-Hant": "支援觸控、鍵盤與手把",
+  "en": "Touch, keyboard and controller",
+  "ja": "タッチ・キーボード・コントローラー対応",
+  "zh-Hans": "支援触控、键盘与手把"
+ },
+ "plat.f4": {
+  "zh-Hant": "輕鬆・認真・地獄 三種難度",
+  "en": "Easy, Normal and Hell difficulties",
+  "ja": "簡単・普通・地獄の三難易度",
+  "zh-Hans": "轻松・认真・地狱 三种难度"
+ },
+ "plat.f5": {
+  "zh-Hant": "不需註冊帳號，存檔只在你的裝置",
+  "en": "No account needed; saves stay on your device",
+  "ja": "アカウント登録不要、セーブは端末内のみ",
+  "zh-Hans": "不需注册账号，存档只在你的装置"
+ },
+ "plat.f6": {
+  "zh-Hant": "通關後還有無盡死鬥模式",
+  "en": "Endless Deathmatch mode after the finale",
+  "ja": "クリア後は果てなき死闘モード",
+  "zh-Hans": "通关后还有无尽死斗模式"
+ },
+ "footer.privacy": {
+  "zh-Hant": "隱私權政策",
+  "en": "Privacy Policy",
+  "ja": "プライバシーポリシー",
+  "zh-Hans": "隐私权政策"
+ },
+ "footer.support": {
+  "zh-Hant": "支援與常見問題",
+  "en": "Support & FAQ",
+  "ja": "サポート・よくある質問",
+  "zh-Hans": "支援与常见问题"
+ },
+ "footer.manual": {
+  "zh-Hant": "遊戲說明書",
+  "en": "Game Manual",
+  "ja": "ゲーム説明書",
+  "zh-Hans": "游戏说明书"
+ },
+ "footer.ep1": {
+  "zh-Hant": "第一篇《黃巾篇》官網",
+  "en": "Part I: Yellow Turban Rebellion",
+  "ja": "第一篇『黄巾の乱』公式サイト",
+  "zh-Hans": "第一篇《黄巾篇》官网"
+ },
+ "footer.contact": {
+  "zh-Hant": "聯絡",
+  "en": "Contact",
+  "ja": "お問い合わせ",
+  "zh-Hans": "联络"
+ },
+ "footer.site": {
+  "zh-Hant": "網站",
+  "en": "Site",
+  "ja": "サイト",
+  "zh-Hans": "网站"
+ },
+ "footer.rights": {
+  "zh-Hant": "版權所有。",
+  "en": "All rights reserved.",
+  "ja": "All rights reserved.",
+  "zh-Hans": "版权所有。"
+ },
+ "footer.credits": {
+  "zh-Hant": "致謝：部分音效 Powered by Stability AI・字型 霞鶩文楷、Klee One、Cinzel（SIL Open Font License）",
+  "en": "Credits: some sound effects Powered by Stability AI · fonts LXGW WenKai, Klee One, Cinzel (SIL Open Font License)",
+  "ja": "クレジット：一部効果音 Powered by Stability AI・フォント 霞鶩文楷、Klee One、Cinzel（SIL Open Font License）",
+  "zh-Hans": "致谢：部分音效 Powered by Stability AI・字型 霞鹜文楷、Klee One、Cinzel（SIL Open Font License）"
+ },
+ "footer.nothird": {
+  "zh-Hant": "本網站不使用 Cookie 與任何追蹤分析。",
+  "en": "This site uses no cookies and no tracking.",
+  "ja": "本サイトは Cookie やアクセス解析を使用していません。",
+  "zh-Hans": "本网站不使用 Cookie 与任何追踪分析。"
+ },
+ "manual.title": {
+  "zh-Hant": "遊戲說明書",
+  "en": "Game Manual",
+  "ja": "ゲーム説明書",
+  "zh-Hans": "游戏说明书"
+ },
+ "manual.toc": {
+  "zh-Hant": "目錄",
+  "en": "Contents",
+  "ja": "目次",
+  "zh-Hans": "目录"
+ },
+ "manual.top": {
+  "zh-Hant": "回到頂端",
+  "en": "Back to top",
+  "ja": "トップへ戻る",
+  "zh-Hans": "回到顶端"
+ },
+ "manual.langnote": {
+  "zh-Hant": "",
+  "en": "The game itself is in Traditional Chinese; this manual is translated for reference.",
+  "ja": "ゲーム本編は繁体字中国語です。この説明書は参考のための翻訳です。",
+  "zh-Hans": ""
+ },
+ "support.title": {
+  "zh-Hant": "支援與常見問題",
+  "en": "Support & FAQ",
+  "ja": "サポート・よくある質問",
+  "zh-Hans": "支援与常见问题"
+ },
+ "privacy.title": {
+  "zh-Hant": "隱私權政策",
+  "en": "Privacy Policy",
+  "ja": "プライバシーポリシー",
+  "zh-Hans": "隐私权政策"
+ }
+}

@@ -1,0 +1,535 @@
+{
+ "_說明": "EP2 兵種、大將、英雄武技。sprites＝assets/sprites/ 下的動畫條 id（tools/build_assets.py 切自遊戲實際讀的精靈圖）；兵名照 play_ep2_enemies.js 的 DEF 表；特性與應對整理自 ep2/遊戲說明書_EP2_諸侯勤王.md 與設計草稿。大將順序照說明書（李傕→郭汜→樊稠→華雄→董卓）。zh-Hans 留空會自動轉。",
+ "mobs": [
+  {
+   "sprites": [
+    "refugee"
+   ],
+   "tags": [],
+   "name": {
+    "zh-Hant": "流民",
+    "en": "Refugees",
+    "ja": "流民",
+    "zh-Hans": "流民"
+   },
+   "trait": {
+    "zh-Hant": "被戰火裹挾的百姓，開場最常見的雜兵，人多勢眾。",
+    "en": "Common folk swept up in the war — the first foes you meet, and plenty of them.",
+    "ja": "戦火に巻き込まれた民。序盤に最も多く現れる雑兵で、数で押してくる。",
+    "zh-Hans": "被战火裹挟的百姓，开场最常见的杂兵，人多势众。"
+   },
+   "counter": {
+    "zh-Hant": "邊走邊砍，順手收錢財與歷練。",
+    "en": "Cut through as you go and scoop up the coins.",
+    "ja": "歩きながら斬り払い、銭と経験を拾おう。",
+    "zh-Hans": "边走边砍，顺手收钱财与历练。"
+   }
+  },
+  {
+   "sprites": [
+    "blade",
+    "blade_red",
+    "blade_silver",
+    "blade_gold"
+   ],
+   "tags": [],
+   "name": {
+    "zh-Hant": "刀兵（西涼・紅甲・銀甲・金甲）",
+    "en": "Swordsmen (Xiliang · Red · Silver · Gold)",
+    "ja": "刀兵（西涼・赤甲・銀甲・金甲）",
+    "zh-Hans": "刀兵（西凉・红甲・银甲・金甲）"
+   },
+   "trait": {
+    "zh-Hant": "西涼軍的主力，貼身就砍；甲冑越亮越硬。金甲精銳倒下時會遺落大寶箱。",
+    "en": "The backbone of the Xiliang army, slashing at close range. The shinier the armor, the tougher they get — and gold-armored elites drop a big treasure chest.",
+    "ja": "西涼軍の主力で、間合いに入れば斬りかかる。鎧が輝くほど硬い。金甲の精鋭は倒すと大宝箱を落とす。",
+    "zh-Hans": "西凉军的主力，贴身就砍；甲胄越亮越硬。金甲精锐倒下时会遗落大宝箱。"
+   },
+   "counter": {
+    "zh-Hant": "別被包圍，讓營寨與武技分擔清場。",
+    "en": "Don't get surrounded — let your camps and skills share the work.",
+    "ja": "囲まれないように、陣と武技で数を減らそう。",
+    "zh-Hans": "别被包围，让营寨与武技分担清场。"
+   }
+  },
+  {
+   "sprites": [
+    "archer",
+    "archer_silver",
+    "archer_gold"
+   ],
+   "tags": [
+    "ranged"
+   ],
+   "name": {
+    "zh-Hant": "弓手（西涼・銀甲・金甲）",
+    "en": "Archers (Xiliang · Silver · Gold)",
+    "ja": "弓手（西涼・銀甲・金甲）",
+    "zh-Hans": "弓手（西凉・银甲・金甲）"
+   },
+   "trait": {
+    "zh-Hant": "站在射程外拉弓，箭落點先有地上預警圈。",
+    "en": "Shoot from range; a warning circle on the ground marks where the arrows will land.",
+    "ja": "射程の外から弓を引く。矢の落下点には地面に予告の円が出る。",
+    "zh-Hans": "站在射程外拉弓，箭落点先有地上预警圈。"
+   },
+   "counter": {
+    "zh-Hant": "腳下出現箭圈就移開；弓手血薄，衝過去收掉。",
+    "en": "Step out of the circle, then rush in — archers are fragile.",
+    "ja": "足元に円が出たら移動。弓手は脆いので詰めて倒そう。",
+    "zh-Hans": "脚下出现箭圈就移开；弓手血薄，冲过去收掉。"
+   }
+  },
+  {
+   "sprites": [
+    "shield"
+   ],
+   "tags": [
+    "armor"
+   ],
+   "name": {
+    "zh-Hant": "西涼盾甲兵",
+    "en": "Xiliang Shieldbearers",
+    "ja": "西涼の盾甲兵",
+    "zh-Hans": "西凉盾甲兵"
+   },
+   "trait": {
+    "zh-Hant": "扛著獸面大盾的肉牆，血量是同波雜兵的好幾倍。",
+    "en": "Walls of flesh behind beast-faced shields, with several times the HP of other troops in the same wave.",
+    "ja": "獣面の大盾を担いだ肉の壁。同じ波の雑兵の数倍の体力を持つ。",
+    "zh-Hans": "扛着兽面大盾的肉墙，血量是同波杂兵的好几倍。"
+   },
+   "counter": {
+    "zh-Hant": "先清掉周圍雜兵，再集中火力慢慢磨。",
+    "en": "Clear the small fry first, then focus them down.",
+    "ja": "まず周りの雑兵を片づけ、火力を集中して削ろう。",
+    "zh-Hans": "先清掉周围杂兵，再集中火力慢慢磨。"
+   }
+  },
+  {
+   "sprites": [
+    "chain"
+   ],
+   "tags": [
+    "ranged"
+   ],
+   "name": {
+    "zh-Hant": "鎖鏈兵",
+    "en": "Chain Fighters",
+    "ja": "鎖鏈兵",
+    "zh-Hans": "锁链兵"
+   },
+   "trait": {
+    "zh-Hant": "遠遠站定甩出鐵鍊流星錘，出手前有紅線與落點預警。",
+    "en": "Plant their feet and hurl a chained meteor hammer, with a red line and landing marker as warning.",
+    "ja": "離れて立ち止まり、鎖分銅を投げつける。投げる前に赤い線と落下点の予告が出る。",
+    "zh-Hans": "远远站定甩出铁链流星锤，出手前有红线与落点预警。"
+   },
+   "counter": {
+    "zh-Hant": "落點在出手時就鎖定，持續移動即可躲開。",
+    "en": "The target is locked when they throw — keep moving.",
+    "ja": "落下点は投げた瞬間に決まる。動き続ければ避けられる。",
+    "zh-Hans": "落点在出手时就锁定，持续移动即可躲开。"
+   }
+  },
+  {
+   "sprites": [
+    "halberdier"
+   ],
+   "tags": [
+    "armor"
+   ],
+   "name": {
+    "zh-Hant": "西涼長戟兵",
+    "en": "Xiliang Halberdiers",
+    "ja": "西涼の長戟兵",
+    "zh-Hans": "西凉长戟兵"
+   },
+   "trait": {
+    "zh-Hant": "重甲長戟，攻擊距離長、一掃一大片。",
+    "en": "Heavily armored with long halberds — long reach and wide sweeps.",
+    "ja": "重装の長戟兵。間合いが長く、一振りで広く薙ぎ払う。",
+    "zh-Hans": "重甲长戟，攻击距离长、一扫一大片。"
+   },
+   "counter": {
+    "zh-Hant": "別站在戟尖範圍內硬拚，交給營寨與火攻。",
+    "en": "Don't trade blows inside their reach; let camps and fire handle them.",
+    "ja": "戟の間合いで打ち合わず、陣と火攻めに任せよう。",
+    "zh-Hans": "别站在戟尖范围内硬拼，交给营寨与火攻。"
+   }
+  },
+  {
+   "sprites": [
+    "cavalry",
+    "cavalry_gold"
+   ],
+   "tags": [
+    "armor"
+   ],
+   "name": {
+    "zh-Hant": "騎兵（西涼・金甲）",
+    "en": "Cavalry (Xiliang · Gold)",
+    "ja": "騎兵（西涼・金甲）",
+    "zh-Hans": "骑兵（西凉・金甲）"
+   },
+   "trait": {
+    "zh-Hant": "移動最快的鐵騎，直線衝鋒；被打落馬後還會爬起來步戰。",
+    "en": "The fastest troops, charging in straight lines. Knock them off their horse and they get up to fight on foot.",
+    "ja": "最速の鉄騎で一直線に突撃する。落馬させても起き上がって徒歩で戦う。",
+    "zh-Hans": "移动最快的铁骑，直线冲锋；被打落马后还会爬起来步战。"
+   },
+   "counter": {
+    "zh-Hant": "看清衝鋒路線橫移讓開，再回頭收拾。",
+    "en": "Read the charge line, sidestep, then turn and finish them.",
+    "ja": "突撃の線を見て横へかわし、振り返って仕留めよう。",
+    "zh-Hans": "看清冲锋路线横移让开，再回头收拾。"
+   }
+  },
+  {
+   "sprites": [
+    "sorcerer"
+   ],
+   "tags": [
+    "ranged"
+   ],
+   "name": {
+    "zh-Hant": "巫師",
+    "en": "Sorcerers",
+    "ja": "巫師",
+    "zh-Hans": "巫师"
+   },
+   "trait": {
+    "zh-Hant": "遠處唸咒：鎖定咒縮圈、召喚地縛靈纏身定住你，後期還會引落天雷。",
+    "en": "Chant from afar: a shrinking binding circle, earthbound spirits that root you in place, and later, lightning from the sky.",
+    "ja": "遠くで呪文を唱える。縮む束縛の円、地縛霊で足止め、後半には落雷まで呼ぶ。",
+    "zh-Hans": "远处念咒：锁定咒缩圈、召唤地缚灵缠身定住你，后期还会引落天雷。"
+   },
+   "counter": {
+    "zh-Hant": "被圈住就一定要動；唸咒時普攻打得到就能打斷落雷。",
+    "en": "Always move when circled. Hit a sorcerer mid-chant to cancel the lightning.",
+    "ja": "円に囲まれたら必ず動く。詠唱中に通常攻撃を当てれば落雷を止められる。",
+    "zh-Hans": "被圈住就一定要动；念咒时普攻打得到就能打断落雷。"
+   }
+  },
+  {
+   "sprites": [
+    "oil"
+   ],
+   "tags": [
+    "fire"
+   ],
+   "name": {
+    "zh-Hant": "油兵",
+    "en": "Oil Throwers",
+    "ja": "油兵",
+    "zh-Hans": "油兵"
+   },
+   "trait": {
+    "zh-Hant": "潑灑火油，油池落地片刻便自己燒起來，連燒十秒。",
+    "en": "Splash oil that ignites a moment after it lands and burns for ten seconds.",
+    "ja": "火油を撒く。油だまりは落ちてすぐ自ら燃え上がり、十秒燃え続ける。",
+    "zh-Hans": "泼洒火油，油池落地片刻便自己烧起来，连烧十秒。"
+   },
+   "counter": {
+    "zh-Hant": "別踩進燒著的油池；說不定能把賊兵引進火裡。",
+    "en": "Stay out of burning pools — and maybe lure enemies into them.",
+    "ja": "燃える油だまりには踏み込まない。賊兵を誘い込むのも手。",
+    "zh-Hans": "别踩进烧着的油池；说不定能把贼兵引进火里。"
+   }
+  },
+  {
+   "sprites": [
+    "fire_archer"
+   ],
+   "tags": [
+    "ranged",
+    "fire"
+   ],
+   "name": {
+    "zh-Hant": "火箭弓兵",
+    "en": "Fire Archers",
+    "ja": "火矢弓兵",
+    "zh-Hans": "火箭弓兵"
+   },
+   "trait": {
+    "zh-Hant": "專射火箭，尤其愛射你的烽火台。",
+    "en": "Shoot flaming arrows — and love targeting your beacon towers.",
+    "ja": "火矢を射る。とりわけ烽火台を狙うのが好き。",
+    "zh-Hans": "专射火箭，尤其爱射你的烽火台。"
+   },
+   "counter": {
+    "zh-Hant": "點燃的烽火台會用黃色箭頭提示牠們逼近，先下手為強。",
+    "en": "A lit beacon flags their approach with yellow arrows — strike first.",
+    "ja": "火の入った烽火台が黄色い矢印で接近を知らせる。先手を取ろう。",
+    "zh-Hans": "点燃的烽火台会用黄色箭头提示它们逼近，先下手为强。"
+   }
+  }
+ ],
+ "bosses": [
+  {
+   "id": "li_jue",
+   "order": 1,
+   "name": {
+    "zh-Hant": "李傕",
+    "en": "Li Jue",
+    "ja": "李傕",
+    "zh-Hans": "李傕"
+   },
+   "moves": {
+    "zh-Hant": "裂耳震營・追魂回鑼",
+    "en": "Ear-Splitting Gongs · Returning Gongs",
+    "ja": "裂耳震営・追魂回鑼",
+    "zh-Hans": "裂耳震营・追魂回锣"
+   },
+   "trait": {
+    "zh-Hant": "見錢眼開卻武力過人，雙手各持一面鋸齒銅鑼。貼近時雙鑼互拍震出音波，還會把銅鑼沿紅線飛出、再飛回手上。",
+    "en": "Greedy but fearsome, with a sawtooth gong in each hand. Clashes them into a shockwave when you get close, and hurls them out along red lines — and back again.",
+    "ja": "金に目がないが武勇は確か。両手に鋸歯の銅鑼。近づけば打ち合わせて音波を放ち、赤い線に沿って銅鑼を飛ばし、また手元に戻す。",
+    "zh-Hans": "见钱眼开却武力过人，双手各持一面锯齿铜锣。贴近时双锣互拍震出音波，还会把铜锣沿红线飞出、再飞回手上。"
+   },
+   "counter": {
+    "zh-Hant": "紅線一現立刻橫向逃開——回程一樣會傷人。",
+    "en": "The moment red lines appear, move sideways — the return trip hurts too.",
+    "ja": "赤い線が出たらすぐ横へ。戻りの銅鑼にも当たり判定がある。",
+    "zh-Hans": "红线一现立刻横向逃开——回程一样会伤人。"
+   }
+  },
+  {
+   "id": "guo_si",
+   "order": 2,
+   "name": {
+    "zh-Hant": "郭汜",
+    "en": "Guo Si",
+    "ja": "郭汜",
+    "zh-Hans": "郭汜"
+   },
+   "moves": {
+    "zh-Hant": "雙柱旋擊・飛柱・崩城柱獄",
+    "en": "Twin Pillar Spin · Pillar Toss · Citadel Crusher",
+    "ja": "双柱旋撃・飛柱・崩城柱獄",
+    "zh-Hans": "双柱旋击・飞柱・崩城柱狱"
+   },
+   "trait": {
+    "zh-Hant": "青銅綠甲，一雙巨手各握一根斷裂石柱。近身繞身橫掃、離遠擲柱，貼身強攻時冷不防砸地裂土。",
+    "en": "Bronze-green armor and two massive hands, each gripping a broken stone pillar. Spins them up close, throws them at range, and slams the ground if you hug him too long.",
+    "ja": "青銅の緑甲、巨大な両手に折れた石柱。近ければ振り回し、遠ければ投げつけ、張り付き続ければ地を砕く。",
+    "zh-Hans": "青铜绿甲，一双巨手各握一根断裂石柱。近身绕身横扫、离远掷柱，贴身强攻时冷不防砸地裂土。"
+   },
+   "counter": {
+    "zh-Hant": "看腳下暗紅預警圈與落點，打一波就退。",
+    "en": "Watch for the dark red circles and landing marks — hit and back off.",
+    "ja": "足元の暗赤色の円と落下点に注意。一当てしたら下がろう。",
+    "zh-Hans": "看脚下暗红预警圈与落点，打一波就退。"
+   }
+  },
+  {
+   "id": "fan_chou",
+   "order": 3,
+   "name": {
+    "zh-Hant": "樊稠",
+    "en": "Fan Chou",
+    "ja": "樊稠",
+    "zh-Hans": "樊稠"
+   },
+   "moves": {
+    "zh-Hant": "衝鋒鑽甲・旋轉飛彈",
+    "en": "Drill Charge · Spinning Barrage",
+    "ja": "衝鋒鑽甲・旋転飛弾",
+    "zh-Hans": "冲锋钻甲・旋转导弹"
+   },
+   "trait": {
+    "zh-Hant": "銀甲虎將，手上鑽頭可近刺可遠射。沿紅線蓄力猛衝，被刺中會被黏住兩息；原地旋轉射出一圈鑽頭彈幕，拖越久越密。",
+    "en": "A silver-armored brute with drill arms. Charges along a red line — get hit and you're pinned for two seconds — and spins out rings of drill bolts that get denser the longer the fight drags on.",
+    "ja": "銀甲の猛将、両腕の鑽頭は突きにも射撃にも。赤い線に沿って突進し、刺されると二息のあいだ縫い止められる。回転して鑽頭の弾幕を放ち、長引くほど密になる。",
+    "zh-Hans": "银甲虎将，手上钻头可近刺可远射。沿红线蓄力猛冲，被刺中会被黏住两息；原地旋转射出一圈钻头弹幕，拖越久越密。"
+   },
+   "counter": {
+    "zh-Hant": "站到紅線之外；速戰速決。",
+    "en": "Stay off the red line, and end it fast.",
+    "ja": "赤い線の外へ。短期決戦で。",
+    "zh-Hans": "站到红线之外；速战速决。"
+   }
+  },
+  {
+   "id": "hua_xiong",
+   "order": 4,
+   "name": {
+    "zh-Hant": "華雄",
+    "en": "Hua Xiong",
+    "ja": "華雄",
+    "zh-Hans": "华雄"
+   },
+   "moves": {
+    "zh-Hant": "溫酒計時・流星趕月・倒拔山河",
+    "en": "Warm-Wine Timer · Shooting-Star Crescents · Uprooting Mountains",
+    "ja": "温酒の刻限・流星趕月・倒抜山河",
+    "zh-Hans": "温酒计时・流星赶月・倒拔山河"
+   },
+   "trait": {
+    "zh-Hant": "汜水關猛將，雙臂各裝彎鉤刀。登場就開始倒數——時限內斬之便是「溫酒斬華雄」；超時則甲冑碎裂，暴走為狂骨・華雄，連根拔樹掄圈再擲出。",
+    "en": "The terror of Sishui Pass, with hooked blades on both arms. A countdown starts when he appears: beat it and you've \"slain Hua Xiong before the wine went cold\". Run out of time and he berserks, ripping trees from the ground and hurling them.",
+    "ja": "汜水関の猛将、両腕に鉤刀。登場と同時に刻限が始まり、時間内に斬れば「温酒にて華雄を斬る」。過ぎれば鎧が砕けて狂骨・華雄と化し、大樹を引き抜いて振り回し投げつける。",
+    "zh-Hans": "汜水关猛将，双臂各装弯钩刀。登场就开始倒数——时限内斩之便是“温酒斩华雄”；超时则甲胄碎裂，暴走为狂骨・华雄，连根拔树抡圈再掷出。"
+   },
+   "counter": {
+    "zh-Hant": "全力在時限內斬將；追蹤月牙刀氣要繞著甩開。",
+    "en": "Go all-in before the timer runs out; circle to shake off his homing crescents.",
+    "ja": "刻限内に全力で。追尾する三日月の刀気は回り込んで振り切ろう。",
+    "zh-Hans": "全力在时限内斩将；追踪月牙刀气要绕着甩开。"
+   }
+  },
+  {
+   "id": "dong_zhuo",
+   "order": 5,
+   "final": true,
+   "scale": 1,
+   "name": {
+    "zh-Hant": "董卓",
+    "en": "Dong Zhuo",
+    "ja": "董卓",
+    "zh-Hans": "董卓"
+   },
+   "moves": {
+    "zh-Hant": "暴君屠宴・餓鬼吞軍・酒池肉林・萬鬼赴宴",
+    "en": "Tyrant's Banquet · Ravenous Ghosts · Wine Pool & Meat Forest · Feast of Ten Thousand Ghosts",
+    "ja": "暴君屠宴・餓鬼呑軍・酒池肉林・万鬼赴宴",
+    "zh-Hans": "暴君屠宴・饿鬼吞军・酒池肉林・万鬼赴宴"
+   },
+   "trait": {
+    "zh-Hant": "權傾天下的肥虐暴君，死後墮為吞食生靈的妖鬼，手持金酒杯縱情魔宴；還會裂開空間召來義子呂布橫掃戰場。",
+    "en": "The bloated tyrant who seized the empire, now a demon that devours the living, golden goblet in hand. He can even tear open space to summon his adopted son Lü Bu.",
+    "ja": "天下を牛耳った肥えた暴君は、死して生ける者を喰らう妖鬼となり、金の酒杯を手に魔宴に耽る。空間を裂いて養子・呂布まで呼び寄せる。",
+    "zh-Hans": "权倾天下的肥虐暴君，死后堕为吞食生灵的妖鬼，手持金酒杯纵情魔宴；还会裂开空间召来义子吕布横扫战场。"
+   },
+   "counter": {
+    "zh-Hant": "萬鬼赴宴時追上董卓用普攻連砍，打碎他頭頂的金爵，萬鬼即散。",
+    "en": "During the Feast of Ten Thousand Ghosts, chase him down and shatter the golden goblet above his head with basic attacks.",
+    "ja": "万鬼赴宴の間は董卓を追い、通常攻撃で頭上の金の爵を打ち砕けば万鬼は散る。",
+    "zh-Hans": "万鬼赴宴时追上董卓用普攻连砍，打碎他头顶的金爵，万鬼即散。"
+   }
+  },
+  {
+   "id": "diao_chan",
+   "hidden": true,
+   "scale": 1,
+   "name": {
+    "zh-Hant": "？？？",
+    "en": "???",
+    "ja": "？？？",
+    "zh-Hans": "？？？"
+   },
+   "moves": {
+    "zh-Hant": "？？？",
+    "en": "???",
+    "ja": "？？？",
+    "zh-Hans": "？？？"
+   },
+   "trait": {
+    "zh-Hant": "打倒董卓之後，一對傳說中的人物將在烽火中現身。",
+    "en": "After Dong Zhuo falls, a legendary pair appears amid the flames.",
+    "ja": "董卓を討ったのち、伝説の二人が烽火の中に姿を現す。",
+    "zh-Hans": "打倒董卓之后，一对传说中的人物将在烽火中现身。"
+   },
+   "counter": {
+    "zh-Hant": "親自殺到那裡就知道了。",
+    "en": "Fight your way there to find out.",
+    "ja": "自らたどり着いて確かめよ。",
+    "zh-Hans": "亲自杀到那里就知道了。"
+   }
+  }
+ ],
+ "heroes": {
+  "sun_jian": [
+   {
+    "icon": "wuhu",
+    "name": {
+     "zh-Hant": "五虎臨門",
+     "en": "Five Tigers at the Gate",
+     "ja": "五虎臨門",
+     "zh-Hans": "五虎临门"
+    },
+    "d": {
+     "zh-Hant": "平地升起五道宮門，五隻金光靈虎咆哮奔出，滿場追咬賊兵。",
+     "en": "Five palace gates rise from the ground and five golden spirit tigers burst out to hunt the field.",
+     "ja": "地から五つの宮門がせり上がり、金光の霊虎五頭が咆哮して飛び出し、賊兵を追い噛む。",
+     "zh-Hans": "平地升起五道宫门，五只金光灵虎咆哮奔出，满场追咬贼兵。"
+    }
+   },
+   {
+    "icon": "jinchan",
+    "name": {
+     "zh-Hant": "金蟬脫殼",
+     "en": "Golden Cicada Sheds Its Shell",
+     "ja": "金蝉脱殻",
+     "zh-Hans": "金蝉脱壳"
+    },
+    "d": {
+     "zh-Hant": "部將祖茂從天而降當替身，賊兵與大將全轉去追打祖茂，孫堅毫髮無傷。",
+     "en": "His officer Zu Mao drops in as a decoy — every enemy, generals included, turns on Zu Mao while Sun Jian slips away.",
+     "ja": "部将・祖茂が天から降りて身代わりに。賊兵も大将も祖茂を追い、孫堅は無傷。",
+     "zh-Hans": "部将祖茂从天而降当替身，贼兵与大将全转去追打祖茂，孙坚毫发无伤。"
+    }
+   },
+   {
+    "icon": "huxiao",
+    "name": {
+     "zh-Hant": "虎嘯龍吟",
+     "en": "Tiger's Roar, Dragon's Cry",
+     "ja": "虎嘯龍吟",
+     "zh-Hans": "虎啸龙吟"
+    },
+    "d": {
+     "zh-Hant": "虎頭怒吼震退近敵，外圈金龍繞飛一周，留下一圈熊熊火環。",
+     "en": "A tiger's roar blasts back nearby foes while a golden dragon circles outside, leaving a ring of fire.",
+     "ja": "虎の咆哮で近くの敵を吹き飛ばし、外側を金龍が一周して炎の輪を残す。",
+     "zh-Hans": "虎头怒吼震退近敌，外圈金龙绕飞一周，留下一圈熊熊火环。"
+    }
+   },
+   {
+    "icon": "shoumin",
+    "name": {
+     "zh-Hant": "受命於天",
+     "en": "Mandate of Heaven",
+     "ja": "受命於天",
+     "zh-Hans": "受命于天"
+    },
+    "d": {
+     "zh-Hant": "傳國玉璽接連從天而降，專砸賊兵最密集處，地上留下朱紅印痕。",
+     "en": "Imperial Jade Seals rain from the sky onto the thickest crowds, stamping the ground in vermilion.",
+     "ja": "伝国の玉璽が次々と天から降り、賊兵の最も密な所を押し潰して朱の印を残す。",
+     "zh-Hans": "传国玉玺接连从天而降，专砸贼兵最密集处，地上留下朱红印痕。"
+    }
+   },
+   {
+    "icon": "fengxuan",
+    "name": {
+     "zh-Hant": "風旋電掣",
+     "en": "Whirlwind Blaze",
+     "ja": "風旋電掣",
+     "zh-Hans": "风旋电掣"
+    },
+    "d": {
+     "zh-Hant": "雙手持刀疾旋成一團烈焰旋風，邊轉邊走殺出血路，沿途留下火痕。",
+     "en": "Spins his saber into a whirlwind of flame, carving a burning path as he moves.",
+     "ja": "両手で刀を振るい烈焰の旋風と化し、回りながら進んで炎の跡を残す。",
+     "zh-Hans": "双手持刀疾旋成一团烈焰旋风，边转边走杀出血路，沿途留下火痕。"
+    }
+   },
+   {
+    "icon": "huya",
+    "name": {
+     "zh-Hant": "虎牙碎震",
+     "en": "Tiger Fang Shatter",
+     "ja": "虎牙砕震",
+     "zh-Hans": "虎牙碎震"
+    },
+    "d": {
+     "zh-Hant": "虎頭肩甲迸出金色虎牙氣刃，貫穿賊兵、無視半數甲冑，命中處爆出碎甲震波。",
+     "en": "Golden tiger-fang blades burst from his pauldron, piercing through foes and half their armor, then exploding in armor-shattering shockwaves.",
+     "ja": "虎頭の肩甲から金色の虎牙の気刃が飛び、賊兵を貫き鎧の半ばを無視、当たった所で砕甲の衝撃波が弾ける。",
+     "zh-Hans": "虎头肩甲迸出金色虎牙气刃，贯穿贼兵、无视半数甲胄，命中处爆出碎甲震波。"
+    }
+   }
+  ]
+ }
+}
