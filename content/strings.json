@@ -1015,10 +1015,10 @@
   "ja": "黄巾賊が蜂起！関羽・趙雲を操り、陣を張りカードで武技を鍛え、張角の城まで三十波の黄巾大軍を生き延びよ。"
  },
  "series.ep1.platforms": {
-  "zh-Hant": "iPhone・iPad・Mac",
-  "zh-Hans": "iPhone・iPad・Mac",
-  "en": "iPhone · iPad · Mac",
-  "ja": "iPhone・iPad・Mac"
+  "zh-Hant": "iPhone・iPad・Mac・Android",
+  "zh-Hans": "iPhone・iPad・Mac・Android",
+  "en": "iPhone · iPad · Mac · Android",
+  "ja": "iPhone・iPad・Mac・Android"
  },
  "series.ep1.store": {
   "zh-Hant": "App Store 下載",
@@ -1079,5 +1079,11 @@
   "zh-Hans": "第三篇",
   "en": "III",
   "ja": "第三篇"
+ },
+ "series.ep1.gplay": {
+  "zh-Hant": "Google Play",
+  "zh-Hans": "Google Play",
+  "en": "Google Play",
+  "ja": "Google Play"
  }
 }
