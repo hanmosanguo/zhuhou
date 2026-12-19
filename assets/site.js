@@ -8,8 +8,8 @@ const STUDIO = { zh: '蒼曜遊戲工作室', hans: '苍曜游戏工作室', en:
 // 商店連結：null＝顯示「即將推出」；填入網址後該平台按鈕自動變成可點的「前往商店」
 // 諸侯勤王 iPhone 與 Mac 是同一個 App 記錄，上架後兩個都填同一個 App Store 網址
 const STORES = {
-  ios: null,     // 例：'https://apps.apple.com/app/idXXXXXXXXX'
-  mac: null,     // Mac App Store（同一個 App，填同一個網址）
+  ios: 'https://apps.apple.com/app/apple-store/id6838256416?pt=129694083&mt=8&ct=zhuhou_site',  // 12/19 上架
+  mac: 'https://apps.apple.com/app/apple-store/id6838256416?pt=129694083&mt=8&ct=zhuhou_site',  // 同一個 App
 };
 
 const SITE = {

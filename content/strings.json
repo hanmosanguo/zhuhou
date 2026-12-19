@@ -7,10 +7,10 @@
   "zh-Hans": "汉末万人敌－诸侯勤王｜官方网站"
  },
  "meta.desc": {
-  "zh-Hant": "董卓亂政，十八路諸侯各懷鬼胎。率孫堅、張飛，牽著諸侯派來的阿貓阿狗，點烽火、奉聖旨，從會盟大營一路殺到董卓魔宴。三國像素動作生存續作，iPhone・iPad・Mac 2027 年推出。",
-  "en": "Dong Zhuo holds the throne hostage and the rebel lords won't lift a finger. Lead Sun Jian or Zhang Fei, herd the lords' cats and dogs, light the beacons and seize imperial edicts all the way to Dong Zhuo's demon feast. A pixel-art Three Kingdoms action survival sequel, coming to iPhone, iPad and Mac in 2027.",
-  "ja": "董卓が朝廷を牛耳り、十八路の諸侯はそれぞれ思惑を抱えて動かない。孫堅・張飛を率い、諸侯が寄こした犬猫を引き連れ、烽火を上げ聖旨を奉じて、董卓の魔宴まで斬り進め。ドット絵三国志アクションサバイバルの続編、2027年 iPhone・iPad・Mac で登場。",
-  "zh-Hans": "董卓乱政，十八路诸侯各怀鬼胎。率孙坚、张飞，牵着诸侯派来的阿猫阿狗，点烽火、奉圣旨，从会盟大营一路杀到董卓魔宴。三国像素动作生存续作，iPhone・iPad・Mac 2027 年推出。"
+  "zh-Hant": "董卓亂政，十八路諸侯各懷鬼胎。率孫堅、張飛，牽著諸侯派來的阿貓阿狗，點烽火、奉聖旨，從會盟大營一路殺到董卓魔宴。三國像素動作生存續作，iPhone・iPad・Mac 免費下載。",
+  "en": "Dong Zhuo holds the throne hostage and the rebel lords won't lift a finger. Lead Sun Jian or Zhang Fei, herd the lords' cats and dogs, light the beacons and seize imperial edicts all the way to Dong Zhuo's demon feast. A pixel-art Three Kingdoms action survival sequel, out now on iPhone, iPad and Mac.",
+  "ja": "董卓が朝廷を牛耳り、十八路の諸侯はそれぞれ思惑を抱えて動かない。孫堅・張飛を率い、諸侯が寄こした犬猫を引き連れ、烽火を上げ聖旨を奉じて、董卓の魔宴まで斬り進め。ドット絵三国志アクションサバイバルの続編、iPhone・iPad・Mac で配信中。",
+  "zh-Hans": "董卓乱政，十八路诸侯各怀鬼胎。率孙坚、张飞，牵着诸侯派来的阿猫阿狗，点烽火、奉圣旨，从会盟大营一路杀到董卓魔宴。三国像素动作生存续作，iPhone・iPad・Mac 免费下载。"
  },
  "game.name": {
   "zh-Hant": "漢末萬人敵",
@@ -109,10 +109,10 @@
   "zh-Hans": "黄巾虽平，董卓乱政！十八路诸侯会盟讨贼，却个个按兵不动。率江东猛虎孙坚、燕人张飞，牵着诸侯派来的阿猫阿狗，点烽火、奉圣旨，闯过汜水关、虎牢关，直捣董卓魔宴。"
  },
  "hero.meta": {
-  "zh-Hant": "iPhone・iPad・Mac　2027 年推出・免費下載",
-  "en": "iPhone · iPad · Mac · Coming 2027 · Free to download",
-  "ja": "iPhone・iPad・Mac　2027年配信予定・基本無料",
-  "zh-Hans": "iPhone・iPad・Mac　2027 年推出・免费下载"
+  "zh-Hant": "iPhone・iPad・Mac　發售中・免費下載",
+  "en": "iPhone · iPad · Mac · Out now · Free to download",
+  "ja": "iPhone・iPad・Mac　配信中・基本無料",
+  "zh-Hans": "iPhone・iPad・Mac　发售中・免费下载"
  },
  "btn.discord": {
   "zh-Hant": "加入 Discord",
@@ -739,10 +739,10 @@
   "zh-Hans": "平台与售价"
  },
  "plat.title": {
-  "zh-Hant": "2027 年推出",
-  "en": "Coming in 2027",
-  "ja": "2027年配信予定",
-  "zh-Hans": "2027 年推出"
+  "zh-Hant": "發售中",
+  "en": "Out now",
+  "ja": "配信中",
+  "zh-Hans": "发售中"
  },
  "plat.price": {
   "zh-Hant": "免費下載・第一位大將前免費暢玩",
@@ -1063,10 +1063,10 @@
   "ja": "iPhone・iPad・Mac"
  },
  "series.ep2.when": {
-  "zh-Hant": "2027 年推出",
-  "zh-Hans": "2027 年推出",
-  "en": "Coming in 2027",
-  "ja": "2027年配信予定"
+  "zh-Hant": "發售中",
+  "zh-Hans": "发售中",
+  "en": "Out now",
+  "ja": "配信中"
  },
  "series.ep3.no": {
   "zh-Hant": "第三篇",
