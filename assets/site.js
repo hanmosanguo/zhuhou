@@ -12,6 +12,9 @@ const STORES = {
   mac: 'https://apps.apple.com/app/apple-store/id6838256416?pt=129694083&mt=8&ct=zhuhou_site',  // 同一個 App
 };
 
+// 廣告進站（?utm_source=meta）：商店連結改用獨立代碼 ct=meta_ep2，才能分開統計廣告帶來的下載
+if (/[?&]utm_source=meta(&|$)/.test(location.search)) for (const k in STORES) if (STORES[k]) STORES[k] = STORES[k].replace('ct=zhuhou_site', 'ct=meta_ep2');
+
 const SITE = {
   discord: 'https://discord.gg/j6zhhXjq9u',
   email: 'hanmosanguo@gmail.com',
@@ -67,6 +70,9 @@ const SITE = {
     document.querySelectorAll('a[data-discord]').forEach(a => { a.href = SITE.discord; });
     document.querySelectorAll('a[data-email]').forEach(a => { a.href = 'mailto:' + SITE.email; if (!a.children.length && a.textContent.indexOf('@') >= 0) a.textContent = SITE.email; else a.querySelectorAll('span').forEach(sp => { if (sp.textContent.indexOf('@') >= 0) sp.textContent = SITE.email; }); });
     document.querySelectorAll('[data-year]').forEach(el => { el.textContent = SITE.year; });
+
+    // 首屏下載按鈕
+    document.querySelectorAll('a[data-appstore]').forEach(a => { if (STORES.ios) a.href = STORES.ios; });
 
     // 商店按鈕
     document.querySelectorAll('[data-store]').forEach(el => {

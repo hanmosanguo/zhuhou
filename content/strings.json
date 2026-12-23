@@ -114,6 +114,12 @@
   "ja": "iPhone・iPad・Mac　配信中・基本無料",
   "zh-Hans": "iPhone・iPad・Mac　发售中・免费下载"
  },
+ "btn.appstore": {
+  "zh-Hant": "App Store 免費下載",
+  "en": "Free on the App Store",
+  "ja": "App Store で無料ダウンロード",
+  "zh-Hans": "App Store 免费下载"
+ },
  "btn.discord": {
   "zh-Hant": "加入 Discord",
   "en": "Join our Discord",
