@@ -895,10 +895,10 @@
   "zh-Hans": "致谢：部分音效 Powered by Stability AI・字型 霞鹜文楷、Klee One、Cinzel（SIL Open Font License）"
  },
  "footer.nothird": {
-  "zh-Hant": "本網站不使用 Cookie 與任何追蹤分析。",
-  "en": "This site uses no cookies and no tracking.",
-  "ja": "本サイトは Cookie やアクセス解析を使用していません。",
-  "zh-Hans": "本网站不使用 Cookie 与任何追踪分析。"
+  "zh-Hant": "本網站不使用 Cookie，只統計匿名瀏覽人次。",
+  "en": "This site uses no cookies and only counts anonymous visits.",
+  "ja": "本サイトは Cookie を使用せず、匿名のアクセス数のみ集計しています。",
+  "zh-Hans": "本网站不使用 Cookie，只统计匿名浏览人次。"
  },
  "manual.title": {
   "zh-Hant": "遊戲說明書",
